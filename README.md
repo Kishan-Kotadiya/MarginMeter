@@ -173,3 +173,13 @@ MIT License — free to use, copy and modify. See [LICENSE](LICENSE).
 
 **MarginMeter by Sarangi Attire**
 **Founder: Kishan Kotadiya**
+
+## ⬇ Download MarginMeter for Windows (EXE)
+
+**[⬇ Download MarginMeter Setup Tauri.exe (v1.3.0)](https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/MarginMeter.Setup.Tauri.exe)**
+
+Or see all downloads on the [Releases page](https://github.com/Kishan-Kotadiya/marginmeter/releases). The installer is unsigned, so Windows SmartScreen may show a warning — click **More info → Run anyway**.
+
+## Coming Soon
+
+Other platforms coming soon — Amazon, Flipkart, Myntra etc. are **Coming Soon** and not yet available. MarginMeter currently supports **Meesho + AJIO**.
