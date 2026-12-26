@@ -150,9 +150,9 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 ## Build from source
 
 - **Browser version:** just open `index.html` — single file, no build step.
-- **Windows (Tauri/Rust):** see [`tauri/README.md`](tauri/README.md), or run
+- **Windows:** download the full source package [marginmeter-github.zip](https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/marginmeter-github.zip) from the [Releases](https://github.com/Kishan-Kotadiya/marginmeter/releases) page — it contains the Tauri desktop source and build files. Or run
   the GitHub Actions workflow *Build Windows Installer (Rust + Tauri)*.
-- **Windows (Electron):** `cd electron && npm install && npm run build:win`
+
 
 ## Coming Soon
 
