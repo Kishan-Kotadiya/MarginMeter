@@ -8,8 +8,9 @@ after you lose money.
 **▶ Use it free in your browser (mobile friendly, no login, no install):**
 **https://kishan-kotadiya.github.io/marginmeter/**
 
-**⬇ Windows app:** download `MarginMeter Setup Tauri.exe` from the
-[Releases](../../releases) page (small ~3.4 MB installer, works offline).
+**⬇ Download MarginMeter for Windows (EXE):**
+https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/MarginMeter.Setup.Tauri.exe
+(small ~3.4 MB installer, works offline)
 
 ![MarginMeter Meesho calculator](screenshots/marginmeter-meesho-generic-all-filled.png)
 ![MarginMeter AJIO calculator](screenshots/marginmeter-ajio-generic-all-filled.png)
@@ -49,10 +50,11 @@ works offline. You can also download `index.html` and open it directly.
 
 ## Download for Windows
 
-From [Releases](../../releases):
+Direct download:
+**https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/MarginMeter.Setup.Tauri.exe**
 
 - **`MarginMeter Setup Tauri.exe`** ⭐ recommended — fast Rust/Tauri build, ~3.4 MB
-- `MarginMeter Setup Electron.exe` — alternative Electron build
+- All versions: [Releases](https://github.com/Kishan-Kotadiya/marginmeter/releases)
 
 The installer is currently unsigned, so Windows SmartScreen may show
 "Windows protected your PC" → click **More info → Run anyway**.
@@ -152,6 +154,19 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
   the GitHub Actions workflow *Build Windows Installer (Rust + Tauri)*.
 - **Windows (Electron):** `cd electron && npm install && npm run build:win`
 
+## Coming Soon
+
+Other platforms coming soon — Amazon, Flipkart, Myntra and more seller
+calculators are planned. Currently available: **Meesho + AJIO**.
+
+## Sarangi Attire Signature font
+
+The brand display font **Sarangi Attire Signature** is included in
+[`fonts/`](fonts/) as TTF, OTF and WOFF2 (basic Latin A–Z, a–z, 0–9 and
+selected punctuation), with a specimen preview image.
+
+![Sarangi Attire Signature specimen](fonts/SarangiAttireSignature_Specimen.png)
+
 ## Keywords
 
 Meesho profit calculator · AJIO profit calculator · Meesho price calculator ·
@@ -173,13 +188,3 @@ MIT License — free to use, copy and modify. See [LICENSE](LICENSE).
 
 **MarginMeter by Sarangi Attire**
 **Founder: Kishan Kotadiya**
-
-## ⬇ Download MarginMeter for Windows (EXE)
-
-**[⬇ Download MarginMeter Setup Tauri.exe (v1.3.0)](https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/MarginMeter.Setup.Tauri.exe)**
-
-Or see all downloads on the [Releases page](https://github.com/Kishan-Kotadiya/marginmeter/releases). The installer is unsigned, so Windows SmartScreen may show a warning — click **More info → Run anyway**.
-
-## Coming Soon
-
-Other platforms coming soon — Amazon, Flipkart, Myntra etc. are **Coming Soon** and not yet available. MarginMeter currently supports **Meesho + AJIO**.

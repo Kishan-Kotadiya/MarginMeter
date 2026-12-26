@@ -1350,8 +1350,8 @@ var FIELDS=["aj-mrp","aj-td","aj-margin","aj-gst","aj-cost","aj-pack","aj-target
 function marginModel(){var r=document.querySelector('input[name="aj-model"]:checked');return r?r.value:"fixed"}
 function fixedMargin(){return 38}
 function effectiveMargin(){return marginModel()==="fixed"?38:20}
-function fixedReturnPrice(){if(marginModel()!=="scm")return 0;var v=num("aj-return-ship");return v===null?95:Math.max(0,v)}
-function forwardCharge(){if(marginModel()!=="scm")return 0;var v=num("aj-forward");return v===null?75:Math.max(0,v)}
+function fixedReturnPrice(){if(marginModel()!=="scm")return 0;var v=num("aj-return-ship");return v===null?75:Math.max(0,v)}
+function forwardCharge(){if(marginModel()!=="scm")return 0;var v=num("aj-forward");return v===null?95:Math.max(0,v)}
 var HIST_KEY="ajio-profit-calculator-saved-v1",PRESET_KEY="ajio-profit-calculator-presets-v1";
 function companyNow(){try{var v=JSON.parse(localStorage.getItem("meesho-profit-calculator-company-v1")||"null");return v&&v.name?String(v.name):""}catch(e){return ""}}
 function setCompanyFromItem(item){if(!item||!item.company)return;try{var v=JSON.parse(localStorage.getItem("meesho-profit-calculator-company-v1")||"null")||{};v.name=item.company;localStorage.setItem("meesho-profit-calculator-company-v1",JSON.stringify(v))}catch(e){}
