@@ -1,7 +1,7 @@
-# MarginMeter — Meesho & AJIO Profit Calculator for Indian Sellers
+# MarginMeter — Meesho, AJIO & Flipkart Profit Calculator for Indian Sellers
 
-**Free Meesho profit calculator + AJIO profit calculator in one software.**
-Calculate the right listing price, wrong/defective price, AJIO invoice price,
+**Free Meesho profit calculator + AJIO profit calculator + Flipkart profit calculator in one software.**
+Calculate the right listing price, wrong/defective price, AJIO invoice price, Flipkart bank settlement,
 margin, GST, return loss and real profit per order — before you list, not
 after you lose money.
 
@@ -9,7 +9,7 @@ after you lose money.
 **https://kishan-kotadiya.github.io/marginmeter/**
 
 **⬇ Download MarginMeter for Windows (EXE):**
-https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/MarginMeter.Setup.Tauri.exe
+https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.4.0/MarginMeter.Setup.Tauri.exe
 (small ~3.4 MB installer, works offline)
 
 ![MarginMeter Meesho calculator](screenshots/marginmeter-meesho-generic-all-filled.png)
@@ -22,11 +22,12 @@ https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/MarginMe
 Indian marketplace sellers lose money quietly: returns, RTO, ad cost,
 discounts and GST eat the profit that looked fine on paper. MarginMeter
 puts every cost into one calculation and **generates the selling price you
-need** for your target profit — for Meesho and AJIO, the two marketplaces
+need** for your target profit — for Meesho, AJIO and Flipkart, the marketplaces
 where pricing rules are completely different.
 
 - ✅ **Meesho pricing calculator** — Normal price + Wrong/Defective price
 - ✅ **AJIO margin calculator** — Fixed Intake Margin & Intake Margin + SCM
+- ✅ **Flipkart settlement calculator** — seller tier fixed fee, forward + reverse (return) logistics, bank settlement
 - ✅ **Automatic GST** by product category + selling price (government slabs)
 - ✅ Returns, RTO-style loss, repackaging, ad cost, packaging — all counted
 - ✅ Works in **mobile browser**, desktop browser and as a Windows app
@@ -42,7 +43,7 @@ fully responsive for mobile screens, and after the first load it also
 works offline. You can also download `index.html` and open it directly.
 
 1. Enter your **company name** in the popup.
-2. Choose **Meesho** or **AJIO** at the top.
+2. Choose **Meesho**, **AJIO** or **Flipkart** at the top.
 3. Select **what you are selling** — GST is applied automatically.
 4. Fill your costs, or tap **Load generic example** to see a filled demo.
 5. Read your generated prices and profit instantly. Save presets, check
@@ -51,7 +52,7 @@ works offline. You can also download `index.html` and open it directly.
 ## Download for Windows
 
 Direct download:
-**https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/MarginMeter.Setup.Tauri.exe**
+**https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.4.0/MarginMeter.Setup.Tauri.exe**
 
 - **`MarginMeter Setup Tauri.exe`** ⭐ recommended — fast Rust/Tauri build, ~3.4 MB
 - All versions: [Releases](https://github.com/Kishan-Kotadiya/marginmeter/releases)
@@ -114,6 +115,23 @@ Invoice price  = Customer price × (1 − margin × (1 + GST))
 discount 10%, Fixed Intake Margin 38%, manufacturing ₹499 → customer price
 ₹1,124.55, invoice ₹675.85, profit if kept ₹114.85.
 
+## Flipkart Profit Calculator — how it works
+
+Choose your **seller tier** (Bronze / Silver / Gold / Diamond), category and
+product. Fixed charges are locked automatically from the tier + product, and
+GST is applied automatically by category + selling price. Enter
+manufacturing cost, packaging, ad cost, return rate, repackaging and target
+profit — MarginMeter generates the **listing price**, customer price after
+promotion, **bank settlement** if delivered, estimated profit after returns,
+and loss on one return.
+
+Return (reverse logistics) uses the **highest National rate** for the weight
+and order-value slab, so a far-away return does not surprise you — for
+apparel up to 0.5 kg that is ₹197 (order up to ₹500), ₹225 (₹501–₹1,000)
+and ₹236 (above ₹1,000), plus GST on the reverse fee and the fixed fee.
+TCS/TDS are shown as recoverable credits, not final costs. All example
+values are generic demo numbers (manufacturing ₹499) — enter your own costs.
+
 ## Automatic GST by category
 
 No need to remember GST slabs. Select what you are selling — Garments,
@@ -127,12 +145,12 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 
 ## Features
 
-- Meesho + AJIO calculators, same clean format, 2×2 dialog boxes
-- Calculator / History / Saved Presets / Pricing Guide for both platforms
+- Meesho + AJIO + Flipkart calculators, same clean format, 2×2 dialog boxes
+- Calculator / History / Saved Presets / Pricing Guide for all platforms
 - Company name popup, company shown in history, presets, print and backup
 - Generic example button fills every value (manufacturing ₹499 in both)
 - Local backup: Export opens the Windows file save dialog — choose any
-  folder or pen drive; one backup covers Meesho + AJIO data
+  folder or pen drive; one backup covers Meesho + AJIO + Flipkart data
 - Print-ready pricing report
 - Premium typography (Plus Jakarta Sans + Inter), light/auto/dark theme
 - No login, no telemetry, no internet needed, zero recurring cost
@@ -150,14 +168,14 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 ## Build from source
 
 - **Browser version:** just open `index.html` — single file, no build step.
-- **Windows:** download the full source package [marginmeter-github.zip](https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/marginmeter-github.zip) from the [Releases](https://github.com/Kishan-Kotadiya/marginmeter/releases) page — it contains the Tauri desktop source and build files. Or run
+- **Windows:** download the full source package [marginmeter-github.zip](https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.4.0/marginmeter-github.zip) from the [Releases](https://github.com/Kishan-Kotadiya/marginmeter/releases) page — it contains the Tauri desktop source and build files. Or run
   the GitHub Actions workflow *Build Windows Installer (Rust + Tauri)*.
 
 
 ## Coming Soon
 
-Other platforms coming soon — Amazon, Flipkart, Myntra and more seller
-calculators are planned. Currently available: **Meesho + AJIO**.
+Other platforms coming soon — Amazon, Myntra and more seller
+calculators are planned. Currently available: **Meesho + AJIO + Flipkart**.
 
 ## Sarangi Attire Signature font
 
@@ -169,8 +187,8 @@ selected punctuation), with a specimen preview image.
 
 ## Keywords
 
-Meesho profit calculator · AJIO profit calculator · Meesho price calculator ·
-AJIO margin calculator · seller pricing calculator India · e-commerce profit
+Meesho profit calculator · AJIO profit calculator · Flipkart profit calculator · Meesho price calculator ·
+AJIO margin calculator · Flipkart settlement calculator · Flipkart seller calculator · seller pricing calculator India · e-commerce profit
 calculator · margin calculator · Meesho seller calculator · AJIO seller
 calculator · listing price calculator · return loss calculator · GST
 calculator for sellers
