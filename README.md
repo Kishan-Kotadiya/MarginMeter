@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/MarginMeter_App_Icon.png" alt="MarginMeter logo" width="140"></p><h1 align="center">MarginMeter — Meesho, AJIO, Flipkart & Snapdeal Profit Calculator for Indian Sellers</h1>
+# MarginMeter — Meesho, AJIO, Flipkart & Snapdeal Profit Calculator for Indian Sellers
 
 **Free Meesho + AJIO + Flipkart + Snapdeal profit calculators in one software.**
 Calculate the right listing price, wrong/defective price, AJIO invoice price, Flipkart bank settlement,
@@ -11,6 +11,8 @@ after you lose money.
 **⬇ Download MarginMeter for Windows (EXE):**
 https://github.com/Kishan-Kotadiya/MarginMeter/releases/download/v1.5.0/MarginMeter.Setup.Tauri.exe
 (small ~3.4 MB installer, works offline)
+
+![MarginMeter — Meesho, Flipkart, Snapdeal and AJIO](assets/MarginMeter_All_Platforms.png)
 
 ![MarginMeter Meesho calculator](screenshots/marginmeter-meesho-generic-all-filled.png)
 ![MarginMeter AJIO calculator](screenshots/marginmeter-ajio-generic-all-filled.png)
@@ -146,12 +148,12 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 
 ## Features
 
-- Meesho + AJIO + Flipkart + Snapdeal calculators, same clean format, 2×2 dialog boxes
+- Meesho + AJIO + Flipkart calculators, same clean format, 2×2 dialog boxes
 - Calculator / History / Saved Presets / Pricing Guide for all platforms
 - Company name popup, company shown in history, presets, print and backup
 - Generic example button fills every value (manufacturing ₹499 in both)
 - Local backup: Export opens the Windows file save dialog — choose any
-  folder or pen drive; one backup covers Meesho + AJIO + Flipkart + Snapdeal data
+  folder or pen drive; one backup covers Meesho + AJIO + Flipkart data
 - Print-ready pricing report
 - Premium typography (Plus Jakarta Sans + Inter), light/auto/dark theme
 - No login, no telemetry, no internet needed, zero recurring cost
@@ -176,7 +178,7 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 ## Coming Soon
 
 Other platforms coming soon — Amazon, Myntra and more seller
-calculators are planned. Currently available: **Meesho + AJIO + Flipkart + Snapdeal**.
+calculators are planned. Currently available: **Meesho + AJIO + Flipkart**.
 
 ## Sarangi Attire Signature font
 
