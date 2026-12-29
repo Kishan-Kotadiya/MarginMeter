@@ -14,8 +14,10 @@ https://github.com/Kishan-Kotadiya/MarginMeter/releases/download/v1.5.0/MarginMe
 
 ![MarginMeter — Meesho, Flipkart, Snapdeal and AJIO](assets/MarginMeter_All_Platforms.png)
 
-![MarginMeter Meesho calculator](screenshots/marginmeter-meesho-generic-all-filled.png)
-![MarginMeter AJIO calculator](screenshots/marginmeter-ajio-generic-all-filled.png)
+![MarginMeter Meesho calculator](screenshots/marginmeter-meesho-v150.png)
+![MarginMeter Flipkart calculator](screenshots/marginmeter-flipkart-v150.png)
+![MarginMeter Snapdeal calculator](screenshots/marginmeter-snapdeal-v150.png)
+![MarginMeter AJIO calculator](screenshots/marginmeter-ajio-v150.png)
 
 ---
 
@@ -160,13 +162,11 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 
 ## Screenshots
 
-| Meesho | AJIO |
+| Meesho | Flipkart |
 |---|---|
-| ![Meesho GST category](screenshots/marginmeter-meesho-category-gst-light.png) | ![AJIO layout](screenshots/marginmeter-ajio-2x2.png) |
-| ![Meesho mobile](screenshots/marginmeter-meesho-narrow.png) | ![AJIO mobile](screenshots/marginmeter-ajio-narrow.png) |
-
-![Company popup](screenshots/marginmeter-company-popup-light.png)
-![AJIO SCM breakdown](screenshots/marginmeter-ajio-scm-breakdown-gst.png)
+| ![Meesho](screenshots/marginmeter-meesho-v150.png) | ![Flipkart](screenshots/marginmeter-flipkart-v150.png) |
+| **Snapdeal** | **AJIO** |
+| ![Snapdeal](screenshots/marginmeter-snapdeal-v150.png) | ![AJIO](screenshots/marginmeter-ajio-v150.png) |
 
 ## Build from source
 
