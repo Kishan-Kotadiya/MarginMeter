@@ -26,9 +26,9 @@ jobs:
           Copy-Item index.html marginmeter-github/tauri/src/index.html -Force
           Copy-Item README.md marginmeter-github/README.md -Force
           $conf = "marginmeter-github/tauri/src-tauri/tauri.conf.json"
-          (Get-Content $conf -Raw) -replace '1\.3\.0','1.4.0' -replace 'Meesho \+ AJIO','Meesho + AJIO + Flipkart' | Set-Content $conf
+          (Get-Content $conf -Raw) -replace '1\.3\.0','1.5.0' -replace 'Meesho \+ AJIO','Meesho + AJIO + Flipkart + Snapdeal' | Set-Content $conf
           $cargo = "marginmeter-github/tauri/src-tauri/Cargo.toml"
-          (Get-Content $cargo -Raw) -replace 'version = "1\.3\.0"','version = "1.4.0"' | Set-Content $cargo
+          (Get-Content $cargo -Raw) -replace 'version = "1\.3\.0"','version = "1.5.0"' | Set-Content $cargo
           Compress-Archive -Path marginmeter-github -DestinationPath marginmeter-github.zip -Force
       - name: Build installer
         working-directory: marginmeter-github/tauri/src-tauri
@@ -43,15 +43,15 @@ jobs:
         with:
           name: MarginMeter-Setup-Tauri
           path: MarginMeter.Setup.Tauri.exe
-      - name: Publish v1.4.0 release
+      - name: Publish v1.5.0 release
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $notes = "MarginMeter v1.4.0 - Meesho + AJIO + Flipkart profit calculator by Sarangi Attire (Founder: Kishan Kotadiya). New: Flipkart calculator with seller-tier fixed charges, forward and National reverse (return) logistics, bank settlement, automatic GST and generic example (manufacturing Rs.499). Unsigned installer: Windows SmartScreen may show More info -> Run anyway."
-          gh release view v1.4.0 --repo $env:GITHUB_REPOSITORY 2>$null
+          $notes = "MarginMeter v1.5.0 - Meesho + AJIO + Flipkart + Snapdeal profit calculator by Sarangi Attire (Founder: Kishan Kotadiya). New: Snapdeal calculator. Unsigned installer: Windows SmartScreen may show More info -> Run anyway."
+          gh release view v1.5.0 --repo $env:GITHUB_REPOSITORY 2>$null
           if ($LASTEXITCODE -ne 0) {
-            gh release create v1.4.0 --repo $env:GITHUB_REPOSITORY --title "MarginMeter v1.4.0 - Meesho + AJIO + Flipkart" --notes $notes MarginMeter.Setup.Tauri.exe marginmeter-github.zip
+            gh release create v1.5.0 --repo $env:GITHUB_REPOSITORY --title "MarginMeter v1.5.0 - Meesho + AJIO + Flipkart + Snapdeal" --notes $notes MarginMeter.Setup.Tauri.exe marginmeter-github.zip
           } else {
-            gh release upload v1.4.0 --repo $env:GITHUB_REPOSITORY --clobber MarginMeter.Setup.Tauri.exe marginmeter-github.zip
+            gh release upload v1.5.0 --repo $env:GITHUB_REPOSITORY --clobber MarginMeter.Setup.Tauri.exe marginmeter-github.zip
           }
