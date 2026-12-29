@@ -1,4 +1,4 @@
-# MarginMeter — Meesho, AJIO, Flipkart & Snapdeal Profit Calculator for Indian Sellers
+<p align="center"><img src="assets/MarginMeter_App_Icon.png" alt="MarginMeter logo" width="140"></p><h1 align="center">MarginMeter — Meesho, AJIO, Flipkart & Snapdeal Profit Calculator for Indian Sellers</h1>
 
 **Free Meesho + AJIO + Flipkart + Snapdeal profit calculators in one software.**
 Calculate the right listing price, wrong/defective price, AJIO invoice price, Flipkart bank settlement,
@@ -6,10 +6,10 @@ margin, GST, return loss and real profit per order — before you list, not
 after you lose money.
 
 **▶ Use it free in your browser (mobile friendly, no login, no install):**
-**https://kishan-kotadiya.github.io/marginmeter/**
+**https://kishan-kotadiya.github.io/MarginMeter/**
 
 **⬇ Download MarginMeter for Windows (EXE):**
-https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.5.0/MarginMeter.Setup.Tauri.exe
+https://github.com/Kishan-Kotadiya/MarginMeter/releases/download/v1.5.0/MarginMeter.Setup.Tauri.exe
 (small ~3.4 MB installer, works offline)
 
 ![MarginMeter Meesho calculator](screenshots/marginmeter-meesho-generic-all-filled.png)
@@ -38,7 +38,7 @@ where pricing rules are completely different.
 
 ## Use in browser (phone or computer)
 
-Open **https://kishan-kotadiya.github.io/marginmeter/** in any browser —
+Open **https://kishan-kotadiya.github.io/MarginMeter/** in any browser —
 Chrome, Safari, Edge, Firefox. It is a single HTML file (`index.html`),
 fully responsive for mobile screens, and after the first load it also
 works offline. You can also download `index.html` and open it directly.
@@ -53,10 +53,10 @@ works offline. You can also download `index.html` and open it directly.
 ## Download for Windows
 
 Direct download:
-**https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.5.0/MarginMeter.Setup.Tauri.exe**
+**https://github.com/Kishan-Kotadiya/MarginMeter/releases/download/v1.5.0/MarginMeter.Setup.Tauri.exe**
 
 - **`MarginMeter Setup Tauri.exe`** ⭐ recommended — fast Rust/Tauri build, ~3.4 MB
-- All versions: [Releases](https://github.com/Kishan-Kotadiya/marginmeter/releases)
+- All versions: [Releases](https://github.com/Kishan-Kotadiya/MarginMeter/releases)
 
 The installer is currently unsigned, so Windows SmartScreen may show
 "Windows protected your PC" → click **More info → Run anyway**.
@@ -146,12 +146,12 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 
 ## Features
 
-- Meesho + AJIO + Flipkart calculators, same clean format, 2×2 dialog boxes
+- Meesho + AJIO + Flipkart + Snapdeal calculators, same clean format, 2×2 dialog boxes
 - Calculator / History / Saved Presets / Pricing Guide for all platforms
 - Company name popup, company shown in history, presets, print and backup
 - Generic example button fills every value (manufacturing ₹499 in both)
 - Local backup: Export opens the Windows file save dialog — choose any
-  folder or pen drive; one backup covers Meesho + AJIO + Flipkart data
+  folder or pen drive; one backup covers Meesho + AJIO + Flipkart + Snapdeal data
 - Print-ready pricing report
 - Premium typography (Plus Jakarta Sans + Inter), light/auto/dark theme
 - No login, no telemetry, no internet needed, zero recurring cost
@@ -169,14 +169,14 @@ mistake. Always confirm the exact slab for your HSN code with your CA.
 ## Build from source
 
 - **Browser version:** just open `index.html` — single file, no build step.
-- **Windows:** download the full source package [marginmeter-github.zip](https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.5.0/marginmeter-github.zip) from the [Releases](https://github.com/Kishan-Kotadiya/marginmeter/releases) page — it contains the Tauri desktop source and build files. Or run
+- **Windows:** download the full source package [marginmeter-github.zip](https://github.com/Kishan-Kotadiya/MarginMeter/releases/download/v1.5.0/marginmeter-github.zip) from the [Releases](https://github.com/Kishan-Kotadiya/MarginMeter/releases) page — it contains the Tauri desktop source and build files. Or run
   the GitHub Actions workflow *Build Windows Installer (Rust + Tauri)*.
 
 
 ## Coming Soon
 
 Other platforms coming soon — Amazon, Myntra and more seller
-calculators are planned. Currently available: **Meesho + AJIO + Flipkart**.
+calculators are planned. Currently available: **Meesho + AJIO + Flipkart + Snapdeal**.
 
 ## Sarangi Attire Signature font
 
