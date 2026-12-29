@@ -20,7 +20,7 @@ jobs:
       - name: Prepare Tauri source with latest calculator
         shell: pwsh
         run: |
-          Invoke-WebRequest "https://github.com/Kishan-Kotadiya/marginmeter/releases/download/v1.3.0/marginmeter-github.zip" -OutFile source.zip
+          Invoke-WebRequest "https://github.com/Kishan-Kotadiya/MarginMeter/releases/download/v1.3.0/marginmeter-github.zip" -OutFile source.zip
           Expand-Archive source.zip -DestinationPath . -Force
           Copy-Item index.html marginmeter-github/index.html -Force
           Copy-Item index.html marginmeter-github/tauri/src/index.html -Force
